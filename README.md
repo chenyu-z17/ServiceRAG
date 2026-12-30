@@ -132,8 +132,7 @@ npm run dev
 - 数据库初始化脚本为 `deploy/postgres/init/001_init.sql`，全新 PostgreSQL 数据卷会自动执行；应用启动时会自动创建 LangGraph checkpointer 表。
 - LLM 默认示例为 OpenCode Go，通过 `MODEL__LLM__SESSION_HEADER` 配置 `x-opencode-session` 请求头；接入普通 OpenAI 兼容接口时将该变量留空即可关闭。
 - 图片存储支持本地 `data/images` 和阿里云 OSS 私有 Bucket；使用 OSS 时 `OSS__ENDPOINT` 必须与 Bucket 所在地域一致，否则上传会返回 403。
-- Milvus 重排凭据位于 `deploy/milvus/user.yaml` 的 `credential.siliconflow.apikey`，不要在该文件中覆盖 `proxy.http` 端口，避免与 Milvus 管理端口 `9091` 冲突。
-- 完整配置项见模板文件及 `docs/` 下的本地文档。
+- Milvus 重排凭据位于 `deploy/milvus/user.yaml` 的 `credential.siliconflow.apikey`。
 
 ## 常用命令
 
@@ -153,8 +152,3 @@ uv run python scripts/ingest.py --data-dir data --force
 uv run python scripts/search.py --username admin-tenant-b \
   --password "你的演示密码" --query "如何排查 429 错误"
 ```
-
-## 文档
-
-- 部署说明：[deploy/README.md](deploy/README.md)
-- 接口与业务文档：`docs/`（本地协作文档，未纳入 Git）
