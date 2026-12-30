@@ -21,11 +21,7 @@ log:
     maxBackups: 10
     maxAge: 7
 
-proxy:
-  port: 19530
-  http:
-    enabled: true
-    port: 9091
+# 不要覆盖 proxy.http 端口：Milvus 管理端口已使用 9091，重复绑定会导致 proxy 组件启动失败
 
 # SiliconFlow 重排模型凭据：credential 名称供 function.rerank 引用
 credential:
