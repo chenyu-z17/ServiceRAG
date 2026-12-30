@@ -1,0 +1,560 @@
+{
+  "source": "https://docs.dify.ai",
+  "image_count": 79,
+  "images": [
+    {
+      "path": "create-knowledge-embedding-completed.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/create-knowledge-embedding-completed.png",
+      "bytes": 166302,
+      "sha256": "4a1695205bbedd5bd87caaa85855735c87017a24f0b78576bbdc04315fc72169",
+      "status": "cached"
+    },
+    {
+      "path": "indexing-economical-mode.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/indexing-economical-mode.png",
+      "bytes": 36617,
+      "sha256": "da10aa548dcdc0c2eba45670f1ba5db88f3c7b2158c9174d56725c0e9681a9c0",
+      "status": "cached"
+    },
+    {
+      "path": "indexing-full-text-search-settings.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/indexing-full-text-search-settings.png",
+      "bytes": 43847,
+      "sha256": "fdde0d022fdd12e541fcf08aac09853179e921341c8c79097a72c4c552669d0a",
+      "status": "cached"
+    },
+    {
+      "path": "indexing-hybrid-search-settings.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/indexing-hybrid-search-settings.png",
+      "bytes": 105376,
+      "sha256": "0d0f284c573ec4b8f4ad0addce551d989a03113676a3915f1e9f6ce989686340",
+      "status": "cached"
+    },
+    {
+      "path": "indexing-inverted-index-settings.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/indexing-inverted-index-settings.png",
+      "bytes": 38813,
+      "sha256": "cf654525ac4cf9649338b919879c5ada46b49a90848523b38ca84dafd9aeb0f9",
+      "status": "cached"
+    },
+    {
+      "path": "indexing-q2p-vs-q2q-diagram.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/indexing-q2p-vs-q2q-diagram.png",
+      "bytes": 402734,
+      "sha256": "d2d408984b8748a94b56470e31667a6af21769231c359839a63557516ca56de8",
+      "status": "cached"
+    },
+    {
+      "path": "indexing-qa-chunk-format.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/indexing-qa-chunk-format.png",
+      "bytes": 422390,
+      "sha256": "b1e066a887410a24c6210d16a2ab4eae74c750405379e868f4b57fbd55f9d921",
+      "status": "cached"
+    },
+    {
+      "path": "indexing-retrieval-settings.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/indexing-retrieval-settings.png",
+      "bytes": 97596,
+      "sha256": "59140bbe80bfe37ea0efae4ac7b1468dab1875d6e076bf0f6d80e66201157293",
+      "status": "cached"
+    },
+    {
+      "path": "indexing-vector-search-settings.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/indexing-vector-search-settings.png",
+      "bytes": 45858,
+      "sha256": "f02eec3fb0ededb745090c6eecad1c913f2be6ee88694c44fd9f7151cc9c2333",
+      "status": "cached"
+    },
+    {
+      "path": "knowledge-linked-apps.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/knowledge-linked-apps.png",
+      "bytes": 670110,
+      "sha256": "b3be2b774ba4c55bd0cde86c813413fc0e4e3db967bedd9547f610ab8d64eb02",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-bulk-add-metadata-button.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-bulk-add-metadata-button.png",
+      "bytes": 29532,
+      "sha256": "9f29901699c2a58f57294fef4fa38e6f05d13d92925b44289c86c5be979f8e6e",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-bulk-apply-to-all.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-bulk-apply-to-all.png",
+      "bytes": 28200,
+      "sha256": "17ca49e1f071436efb0c77b1dbe4852f96b0b4839dfcc37d36104eba341bedc3",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-bulk-clear-multiple-values.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-bulk-clear-multiple-values.png",
+      "bytes": 29285,
+      "sha256": "0a9275c2f78bafbbf0ce233978ee81106bc422ffd3d94b64fc5229ec2db01d79",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-bulk-date-picker.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-bulk-date-picker.png",
+      "bytes": 73712,
+      "sha256": "7b932587638f1de968515e19d2191a4f4f987db59a62d86f329e1f6613e3dff0",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-bulk-delete-field.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-bulk-delete-field.png",
+      "bytes": 33176,
+      "sha256": "cab23b9920021e97bffc071e8ea16712545f8bcc4304756efde7914aa5902027",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-bulk-edit-dialog.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-bulk-edit-dialog.png",
+      "bytes": 259466,
+      "sha256": "16d4ee248a6f61009cc1153cdccd26b98af37c5efc39897e51d5c0a31649ef7b",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-bulk-edit-entry.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-bulk-edit-entry.png",
+      "bytes": 270342,
+      "sha256": "d37f9b1cdc2e05d06a990fd7688b1f7ef5cb5f64c9c219ee7ff71d73ce529584",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-bulk-enter-value.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-bulk-enter-value.png",
+      "bytes": 27593,
+      "sha256": "509e1844410f797fa367e92a75f06d272438da2ffbfa727fd2ad8e09494c41bb",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-bulk-manage-option.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-bulk-manage-option.png",
+      "bytes": 55214,
+      "sha256": "fbc6b05bb61cccf7022c235c438d157ae6847739a9dba6d2df81659283b315b9",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-bulk-new-metadata-option.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-bulk-new-metadata-option.png",
+      "bytes": 59201,
+      "sha256": "5f86765f3601c7fa9699bb5ff10a65a3156e32c986a820cf3d4d1edbf86e04a3",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-bulk-reset-value.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-bulk-reset-value.png",
+      "bytes": 41837,
+      "sha256": "49a9ba40f96a9cb503fbb7ceadfc105069753a3abeb2ec2669081b6350226763",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-bulk-select-existing-field.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-bulk-select-existing-field.png",
+      "bytes": 59308,
+      "sha256": "f8309ec87fcee2c240c9cfb4e02a9f0411f7796ac0fb92924d1f4aa6beee5563",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-doc-details-add-metadata.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-doc-details-add-metadata.png",
+      "bytes": 327236,
+      "sha256": "86a8c997121c50a74fe1ef547fd255c830ec934a6c9aefe2b290f89e3d2be8e6",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-doc-details-edit-button.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-doc-details-edit-button.png",
+      "bytes": 313545,
+      "sha256": "d2da272166aa0e479ef8bd5aaa39417d5256d7758199bd8cd924e12823b3bb8c",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-doc-details-edit-values.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-doc-details-edit-values.png",
+      "bytes": 320973,
+      "sha256": "e10074145c4e753c99536bbd261c81f9127af73596b8b3e4c4b3450d57c4fe60",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-doc-details-enter-value.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-doc-details-enter-value.png",
+      "bytes": 317582,
+      "sha256": "a365d2694881a661e2c2c54eed76b5ed022b378a961a05456f7a5d6d42929dd3",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-doc-details-labeling-panel.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-doc-details-labeling-panel.png",
+      "bytes": 313323,
+      "sha256": "6f50427e6f902b89e9408f7ba7ced9ef400c84fba666c4609e2a5e5e025cb91d",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-doc-details-manage-option.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-doc-details-manage-option.png",
+      "bytes": 326496,
+      "sha256": "ff0a1616dffc523b706410b3f3167acccf0e61e76d2be1be268a4fdefc2f2568",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-doc-details-new-metadata-option.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-doc-details-new-metadata-option.png",
+      "bytes": 326785,
+      "sha256": "8a8c82bd710662f488cea8fc9b494053d6909a5eee49c0bc8156436982bd2186",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-doc-details-select-existing-field.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-doc-details-select-existing-field.png",
+      "bytes": 327995,
+      "sha256": "141f413bbdeaa060d2f296c085930709a70b76a64fd2a838d9215b5e96e19c1b",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-doc-details-start-labeling.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-doc-details-start-labeling.png",
+      "bytes": 465622,
+      "sha256": "e51b4cea941da80f70f9b8c04913da8c9ff089e7a5aa753d3d05869e685062fc",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-field-name-and-value.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-field-name-and-value.png",
+      "bytes": 7757,
+      "sha256": "ece99061ae30234d93865c0a7950c161428318803620fecd89cbf31b46c38d67",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-field-value-count.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-field-value-count.png",
+      "bytes": 4330,
+      "sha256": "f12de7296508c7e9c46b09068cd7de07b9b417dd93ae74fadda66f547a9ce368",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-filter-add-condition.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-filter-add-condition.png",
+      "bytes": 274045,
+      "sha256": "34c948bf51820cd6e0b8837d3db31500ca4ea13e2578bf58f4095a60f7b8f260",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-filter-add-more-conditions.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-filter-add-more-conditions.png",
+      "bytes": 280860,
+      "sha256": "1be0a8abb73d4e684509ee2f938a70a7bb1886c34665b408f4ee5cc291075c60",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-filter-automatic-model.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-filter-automatic-model.png",
+      "bytes": 287720,
+      "sha256": "d0262dab4a2e7722fdf8312b0af302420f9a26c3b904cd4c9768acba5f1db468",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-filter-chatbot.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-filter-chatbot.png",
+      "bytes": 165624,
+      "sha256": "da77591901a52abd586edc5ee8d3de9fcd92a1b7abceee4bb953912539b31631",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-filter-conditions-button.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-filter-conditions-button.png",
+      "bytes": 237950,
+      "sha256": "eaa7a9611e0b4054d982c84ea844ded96db47688e43dbaa1946c253512f000bd",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-filter-date-picker.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-filter-date-picker.png",
+      "bytes": 279153,
+      "sha256": "a92e045f9804e3f652c5dae9fd906ac9875a61084b7027364b516c111f457b15",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-filter-logic-operator.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-filter-logic-operator.png",
+      "bytes": 260828,
+      "sha256": "2ec377e109d78268e8198a9640dc1b88252c436cd821792dae78f363024e7347",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-filter-mode-options.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-filter-mode-options.png",
+      "bytes": 272523,
+      "sha256": "fac468c4f34ddf5750c8ce1ee1ed2c49f4d3f852e3ffe47b8b675d4d30d81340",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-filter-variable-value.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-filter-variable-value.png",
+      "bytes": 278917,
+      "sha256": "14ad08eae903d03eb07889ccbded43d9e08d427226b159823099ba82a3ddce7a",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-panel-edit-field-icon.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-panel-edit-field-icon.png",
+      "bytes": 255563,
+      "sha256": "ea6a8efe574014cba638f9cb90bc40f8338615d58307ea66841ecea2d0bd4b3a",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-panel-entry-button.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-panel-entry-button.png",
+      "bytes": 254502,
+      "sha256": "8238985266f1dbef7298d853a47aab24660b8e8bc1c3f5ddd20800a288abcccd",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-panel-new-metadata-dialog.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-panel-new-metadata-dialog.png",
+      "bytes": 260377,
+      "sha256": "ae544b5b5812257cc4383e39786c46bd77abd8f6f4b071a6505f069c85acb67e",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-panel-renamed-field.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-panel-renamed-field.png",
+      "bytes": 261009,
+      "sha256": "4fe7e8295be5c7a0f5200bb654a6216aa59fcb949710841e5bb2348cb8c75bd2",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-panel-saved-field.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-panel-saved-field.png",
+      "bytes": 260643,
+      "sha256": "88cfc265c6559123f710a9b8ddea55b93434e678e864e01e8cc93af38498d977",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-panel.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-panel.png",
+      "bytes": 250603,
+      "sha256": "0e658cd5aa0848a526442a389b0d21b0449de0db024b9f8f34fa354cb0fe25d3",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-rename-field-dialog.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-rename-field-dialog.png",
+      "bytes": 17590,
+      "sha256": "47eb52cf049b8ba409775fcd13e3ffb9868d0c5509c8eb48056ae65c162e0c78",
+      "status": "cached"
+    },
+    {
+      "path": "metadata-value-type-options.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/metadata-value-type-options.png",
+      "bytes": 21255,
+      "sha256": "529e82a35dee652b8321c4f6d275e3a3ce403c85386a9c89c8bf3498b0f0897d",
+      "status": "cached"
+    },
+    {
+      "path": "multi-path-retrieval-diagram.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/multi-path-retrieval-diagram.png",
+      "bytes": 285561,
+      "sha256": "7d625c876e46b7613be9b9bf3591d4f5e0e6ca6c7eda460a983112c9ff1e126d",
+      "status": "cached"
+    },
+    {
+      "path": "multi-path-retrieval-rerank-requirements.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/multi-path-retrieval-rerank-requirements.png",
+      "bytes": 287363,
+      "sha256": "07ea865d722074578cb260828212c108d47685fd26b4dad37bdb75dbd220ad35",
+      "status": "cached"
+    },
+    {
+      "path": "multi-path-retrieval-settings.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/multi-path-retrieval-settings.png",
+      "bytes": 140498,
+      "sha256": "a534c942e3796241d4cee9010bdb12aa8860284813c38487b7304a0893b46099",
+      "status": "cached"
+    },
+    {
+      "path": "multimodal-knowledge-base.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/multimodal-knowledge-base.png",
+      "bytes": 122685,
+      "sha256": "2345a3f0cf17c2c97ed7bf9cc0e59440d1396c2bcfeca2887195870f656b9a7b",
+      "status": "cached"
+    },
+    {
+      "path": "rerank-model-cohere-setup.png",
+      "url": "https://docs.dify.ai/images/use-dify/knowledge/rerank-model-cohere-setup.png",
+      "bytes": 155038,
+      "sha256": "769079e24294b802841b7c33296b0ca8b493731f6777f32beefc06a28ac955c1",
+      "status": "cached"
+    },
+    {
+      "path": "langfuse-api-keys-dialog.png",
+      "url": "https://docs.dify.ai/images/use-dify/monitor/langfuse-api-keys-dialog.png",
+      "bytes": 262744,
+      "sha256": "3de1be63bec990964f4673fda1774211422817979f002e4a216e2cc9ee0215d1",
+      "status": "cached"
+    },
+    {
+      "path": "langfuse-config-dialog.png",
+      "url": "https://docs.dify.ai/images/use-dify/monitor/langfuse-config-dialog.png",
+      "bytes": 175108,
+      "sha256": "37d236d76d1ef60286813210c88f2316e7b632c08d93a736b681a691b23bc1b9",
+      "status": "cached"
+    },
+    {
+      "path": "langfuse-create-api-keys-button.png",
+      "url": "https://docs.dify.ai/images/use-dify/monitor/langfuse-create-api-keys-button.png",
+      "bytes": 186786,
+      "sha256": "1cb20b233893b8d2f39ff310caa392a554939c410710b94df6a5ac0b9defb4bd",
+      "status": "cached"
+    },
+    {
+      "path": "langfuse-new-project-button.png",
+      "url": "https://docs.dify.ai/images/use-dify/monitor/langfuse-new-project-button.png",
+      "bytes": 159716,
+      "sha256": "3a3bb6d3d956a5101ce279f4fa4b6b7e3fa5f8241dbf0e600fe11a098a03f061",
+      "status": "cached"
+    },
+    {
+      "path": "langfuse-new-project-dialog.png",
+      "url": "https://docs.dify.ai/images/use-dify/monitor/langfuse-new-project-dialog.png",
+      "bytes": 223959,
+      "sha256": "8298ec725fe9432d8f156863cb86dbc3d5f047b65656bbef65bc28ac0fbc34b1",
+      "status": "cached"
+    },
+    {
+      "path": "langfuse-project-settings-menu.png",
+      "url": "https://docs.dify.ai/images/use-dify/monitor/langfuse-project-settings-menu.png",
+      "bytes": 231322,
+      "sha256": "f6247acb25cfc727c4e76fef75f3b39575c15468828e76f1de938f4ae14afa89",
+      "status": "cached"
+    },
+    {
+      "path": "langfuse-traces-list.png",
+      "url": "https://docs.dify.ai/images/use-dify/monitor/langfuse-traces-list.png",
+      "bytes": 102117,
+      "sha256": "6abfd9bed8b31fccffef95feb070fdf814e07d8cdc21ba7a505fd33cc1fe5a6a",
+      "status": "cached"
+    },
+    {
+      "path": "langfuse-tracing-in-service.png",
+      "url": "https://docs.dify.ai/images/use-dify/monitor/langfuse-tracing-in-service.png",
+      "bytes": 90407,
+      "sha256": "e8b43479d1a9f2083e003d91aafaab5037519b3d3ad37c954e07892de785f167",
+      "status": "cached"
+    },
+    {
+      "path": "langfuse-tracing-panel.png",
+      "url": "https://docs.dify.ai/images/use-dify/monitor/langfuse-tracing-panel.png",
+      "bytes": 136415,
+      "sha256": "31bd2292a515015c54ce18541b0c0c7a2cfe63c71390edd5addf2c19ffe75caa",
+      "status": "cached"
+    },
+    {
+      "path": "tracing-debug-app-in-dify.png",
+      "url": "https://docs.dify.ai/images/use-dify/monitor/tracing-debug-app-in-dify.png",
+      "bytes": 204470,
+      "sha256": "e70680a0042bad7c23dab43d5afebf78c320ed11f62e9571fb00ed79cdc3848c",
+      "status": "cached"
+    },
+    {
+      "path": "error-type-code-node-exception.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/error-type-code-node-exception.png",
+      "bytes": 135155,
+      "sha256": "168726761c13a1278ad1a90444aaae4786b3536a0a94aab26e032810d2a9691d",
+      "status": "cached"
+    },
+    {
+      "path": "error-type-code-output-validation.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/error-type-code-output-validation.png",
+      "bytes": 543406,
+      "sha256": "a6fd87fcf7dcc0a2998c2874f05af3a19d3410f3ec7435d31716d2d53ea9e9f5",
+      "status": "cached"
+    },
+    {
+      "path": "error-type-llm-invalid-context-structure.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/error-type-llm-invalid-context-structure.png",
+      "bytes": 133589,
+      "sha256": "0f07469ffb0867e635dd62d4f0c3f9c44ba86c71f01ee461c4482568de4daf5e",
+      "status": "cached"
+    },
+    {
+      "path": "error-type-llm-no-prompt-found.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/error-type-llm-no-prompt-found.png",
+      "bytes": 146906,
+      "sha256": "0d8e3d7e06cece73913310be2bf2ed11264e07b6b873d1dea9ef8bb5a67f45e9",
+      "status": "cached"
+    },
+    {
+      "path": "human-input-action-button-config.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/human-input-action-button-config.png",
+      "bytes": 22040,
+      "sha256": "eadc6f5719164ce0329dc25bc35da670aaec596c8c2c7d45768404427d5076be",
+      "status": "cached"
+    },
+    {
+      "path": "human-input-request-form-example.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/human-input-request-form-example.png",
+      "bytes": 1444487,
+      "sha256": "0f5c850b7bbd7b0b5f284f35491a62a21f446297ee317aedc1ebfbae3c33dff6",
+      "status": "cached"
+    },
+    {
+      "path": "human-input-workflow-example.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/human-input-workflow-example.png",
+      "bytes": 543419,
+      "sha256": "befe0ae3b5b3fbc6ffc75e5f265ab1f591ea330814ced48bcad26c28b3026b9a",
+      "status": "cached"
+    },
+    {
+      "path": "knowledge-retrieval-node-example.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/knowledge-retrieval-node-example.png",
+      "bytes": 116138,
+      "sha256": "3ba484c0884aa3c91024d8aaec177b237dda7a4840489d5055270931bdc5b17f",
+      "status": "cached"
+    },
+    {
+      "path": "llm-memory.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/llm-memory.png",
+      "bytes": 115478,
+      "sha256": "8ae8eabe150e23be92977ca8d15641ec0d1e2633794fcae96d69decfd8140c66",
+      "status": "cached"
+    },
+    {
+      "path": "llm-node-context-variable.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/llm-node-context-variable.png",
+      "bytes": 219359,
+      "sha256": "69c50b469e945059c05275542c9f963e280592fe0d240decfa57c3f3bc9ebebf",
+      "status": "cached"
+    },
+    {
+      "path": "llm-node-file-vision-input.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/llm-node-file-vision-input.png",
+      "bytes": 173630,
+      "sha256": "ab27d2d8c17e25a723ad32c904e576ce5b6aff8b30e429c887a6ef947df7ec00",
+      "status": "cached"
+    },
+    {
+      "path": "llm-node-model-parameters.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/llm-node-model-parameters.png",
+      "bytes": 374145,
+      "sha256": "ee212b923c11e65abdfe82b2f98c92b69675368980521e7c8342423231df0cc0",
+      "status": "cached"
+    },
+    {
+      "path": "llm-node-overview.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/llm-node-overview.png",
+      "bytes": 220382,
+      "sha256": "491dce4c686528bb729efc2769980dc0650757059676cc9fe00d58d100f55d38",
+      "status": "cached"
+    },
+    {
+      "path": "test-with-params.png",
+      "url": "https://docs.dify.ai/images/use-dify/workflow/test-with-params.png",
+      "bytes": 129772,
+      "sha256": "9e1dc831c05cd4396e55ed96322a178be35039f8d3e56e05b667d8b90936ec48",
+      "status": "cached"
+    }
+  ],
+  "failed": []
+}

@@ -1,0 +1,66 @@
+---
+doc_id: dify-cloud-workspace-team-members-management
+title: 管理成员
+sidebarTitle: ''
+description: 添加团队成员，并通过角色管理他们的访问权限
+edition: cloud
+topic: workspace
+language: zh
+source_path: zh/cloud/use-dify/workspace/team-members-management.mdx
+source_url: https://docs.dify.ai/zh/cloud/use-dify/workspace/team-members-management
+source_commit: 86c55d550bb46912bcb3989d899498640af97305
+fetched_at: '2026-12-25T04:08:10+00:00'
+---
+
+> 本文档由 AI 自动翻译。如有任何不准确之处，请参考 [英文原版](/en/cloud/use-dify/workspace/team-members-management)。
+
+在 **设置** > **成员** 中添加和管理工作空间成员。每个成员的访问权限由其角色决定。
+
+## 团队规模限制
+
+工作空间可包含的成员数量取决于订阅计划：
+
+- **Sandbox**：1 个成员
+- **Professional**：3 个成员
+- **Team**：50 个成员
+
+如需提高团队规模上限，可在 **设置** > **账单** 中升级计划。
+
+## 角色
+
+内置角色共有四种：
+
+- **所有者**：拥有工作空间的完全控制权，每个工作空间仅一名。
+- **管理员**：管理成员和模型供应商，并拥有编辑者的全部权限。
+- **编辑者**：创建、编辑和删除应用与知识库。
+- **普通成员**：仅可使用已发布的应用。
+
+>
+> 所有者、管理员和编辑者角色可 **创建** 知识库，但谁能 **查看和使用** 某个已有知识库，由该知识库自身的权限设置决定。
+
+>
+> 在 Dify Enterprise 中，你可以创建 [自定义角色](https://enterprise-docs.dify.ai/zh/use/workspace/roles-and-permissions)，为成员精细分配权限，并控制其可访问的应用和知识库。如需了解更多，请 [联系销售](https://share-na2.hsforms.com/1O3Rajx4URXm88UzneXYpCw40s9fk)。
+
+## 添加成员
+
+所有者和管理员可添加成员。
+
+点击 **添加**，输入一个或多个邮箱地址，选择角色并发送邀请。每个邀请链接会通过邮件发给对应的受邀者。
+
+受邀者接受邀请之前，在成员列表中显示为 `已邀请`。链接 72 小时后过期。过期的邀请会从列表中消失，这时需要点击 **添加** 重新邀请。
+
+如需发送新链接或取消邀请，打开受邀者的 **…** 菜单，选择 **重新发送邀请** 或 **撤回邀请**。只有最新的链接有效。
+
+>
+> 在 Dify Enterprise 中，可从 Okta、Microsoft Entra ID 等身份提供商 [自动同步成员](https://enterprise-docs.dify.ai/zh/administer/members/synchronization/sync-team-members)，无需逐个邀请。如需了解更多，请 [联系销售](https://share-na2.hsforms.com/1O3Rajx4URXm88UzneXYpCw40s9fk)。
+
+## 管理成员
+
+**变更角色**：所有者和管理员可变更任意成员的角色，变更会在该成员下次操作时生效，即使其当前处于登录状态。所有者的角色只能通过转移所有权来变更。
+
+**移除成员**：所有者和管理员可移除任意成员，被移除后成员会立即失去工作空间访问权限。其创建的应用与知识库仍保留在工作空间中。任何人都无法移除所有者。
+
+>
+> 变更角色和移除成员同样会作用于该成员的 [个人访问令牌](/zh/cloud/use-dify/workspace/personal-account-management#个人访问令牌)，从每个令牌下次使用时起生效。
+
+**转移所有权**：只有所有者才能转移所有权。转移需通过发送至所有者邮箱的验证码确认。确认后，所选成员成为新的所有者，原所有者变更为普通成员。

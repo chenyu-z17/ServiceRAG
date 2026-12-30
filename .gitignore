@@ -1,0 +1,43 @@
+# Python 生成文件
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# 虚拟环境
+.venv/
+
+# 前端依赖与构建产物
+node_modules/
+frontend/dist/
+
+# 本地密钥与运行时文件
+.env
+.env.local
+.env.*.local
+!.env.example
+logs/
+*.log
+
+# 测试与代码检查缓存
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# 编辑器与操作系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 本地协作文档与工具配置（只忽略项目根目录，避免误伤 data/docs 等业务数据）
+/docs/
+/AGENTS.md
+/.claude/
+
+# 部署时包含模型 API Key 的 Milvus 覆盖配置
+deploy/milvus/user.yaml

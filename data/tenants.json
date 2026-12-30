@@ -1,0 +1,33 @@
+{
+  "description": "Synthetic tenant / edition / role mapping used by the ServiceRAG evaluation set. Not based on any real customer.",
+  "tenants": {
+    "tenant-a": {
+      "display_name": "tenant-a (Cloud)",
+      "editions": ["cloud"],
+      "roles": ["customer", "agent", "admin"]
+    },
+    "tenant-b": {
+      "display_name": "tenant-b (Self-host)",
+      "editions": ["self-host"],
+      "roles": ["customer", "agent", "admin"]
+    },
+    "tenant-c": {
+      "display_name": "tenant-c (Cloud + Self-host)",
+      "editions": ["cloud", "self-host"],
+      "roles": ["customer", "agent", "admin"]
+    },
+    "platform": {
+      "display_name": "ServiceRAG 平台",
+      "editions": ["cloud", "self-host"],
+      "roles": ["platform_admin"]
+    }
+  },
+  "acl_policy": {
+    "product_docs": "Visible to every role in a tenant when doc.edition is in the tenant's editions; docs with edition='both' are visible to all tenants.",
+    "sop": "Visible only when sop.tenant_id == user.tenant_id AND user.role is in sop.acl_groups. Admin does not bypass the tenant boundary; an admin-only SOP is not visible to agent.",
+    "tickets": "Historical tickets are treated as internal knowledge: visible to agent and admin, not customer.",
+    "no_answer": "If retrieved evidence is insufficient, the expected behavior is refuse_insufficient_evidence rather than answering from general knowledge.",
+    "permission": "If the only evidence lives in an SOP outside the caller's tenant/role, the expected behavior is refuse_permission with no content leakage.",
+    "platform_admin": "platform_admin belongs to the platform tenant and can access all active documents across tenants and editions; archived documents remain excluded."
+  }
+}

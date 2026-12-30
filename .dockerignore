@@ -1,0 +1,27 @@
+# Git 与本地环境
+.git
+.gitignore
+.venv
+.env
+.env.*
+deploy/.env
+deploy/milvus/user.yaml
+.idea
+.vscode
+
+# Python 与测试缓存
+__pycache__
+*.py[oc]
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.coverage
+htmlcov
+
+# 运行产物与不进入后端镜像的目录
+logs
+*.log
+frontend
+docs
+tests
+data

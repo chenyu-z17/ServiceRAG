@@ -1,0 +1,45 @@
+# Milvus 用户覆盖配置
+# 容器内路径：/milvus/configs/user.yaml
+# 说明：仅覆盖需要调整的项，其余参数使用镜像默认值。
+# 注意：本文件包含 SiliconFlow API Key，已加入 .gitignore，不要提交到代码仓库。
+
+# 当前 etcd 未启用鉴权，需关闭 Milvus 3.0 默认的 etcd 认证
+# 否则启动时会因 "etcdserver: authentication is not enabled" 反复退出
+etcd:
+  auth:
+    enabled: false
+
+# standalone 单机部署使用内嵌 Woodpecker 作为消息队列，不依赖外部 Kafka
+mq:
+  type: woodpecker
+
+log:
+  level: info
+  file:
+    rootPath: /var/lib/milvus/logs
+    maxSize: 300
+    maxBackups: 10
+    maxAge: 7
+
+proxy:
+  port: 19530
+  http:
+    enabled: true
+    port: 9091
+
+# SiliconFlow 重排模型凭据：credential 名称供 function.rerank 引用
+credential:
+  siliconflow:
+    apikey: "change_me"
+
+# Milvus 3.0 模型排名器：使用 SiliconFlow 的 rerank 服务
+function:
+  model:
+    requestTimeout: 30s
+  rerank:
+    model:
+      providers:
+        siliconflow:
+          credential: siliconflow
+          enable: true
+          url: https://api.siliconflow.cn/v1/rerank

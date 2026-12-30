@@ -1,0 +1,28 @@
+---
+doc_id: dify-cloud-knowledge-test-retrieval
+title: 测试检索
+sidebarTitle: 测试检索
+description: ''
+edition: cloud
+topic: evaluation
+language: zh
+source_path: zh/cloud/use-dify/knowledge/test-retrieval.mdx
+source_url: https://docs.dify.ai/zh/cloud/use-dify/knowledge/test-retrieval
+source_commit: 86c55d550bb46912bcb3989d899498640af97305
+fetched_at: '2026-12-25T04:08:10+00:00'
+---
+
+> 本文档由 AI 自动翻译。如有任何不准确之处，请参考 [英文原版](/en/cloud/use-dify/knowledge/test-retrieval)。
+
+在知识库中，点击左侧边栏的 **召回测试** 图标，进入测试页面。在这里可模拟用户提问，测试知识库的检索效果，并尝试不同的 [检索设置](/zh/cloud/use-dify/knowledge/create-knowledge/setting-indexing-methods#指定检索设置)，找到效果最好的一组。
+
+>
+> 在召回测试中调整的检索设置，仅在当前测试会话中临时生效。
+
+**记录** 板块记下该知识库的每一次检索，包括：
+
+- 在 **召回测试** 页面进行的测试检索
+- 任何关联应用发起的检索请求，不论来自测试运行还是生产环境
+
+>
+> 召回测试与常规检索共用一个 API 接口。
