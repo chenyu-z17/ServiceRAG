@@ -111,6 +111,8 @@ services:
     build:
       context: ..
       dockerfile: Dockerfile
+      args:
+        UV_DEFAULT_INDEX: ${UV_DEFAULT_INDEX:-https://pypi.org/simple}
     image: servicerag-app:latest
     container_name: servicerag-app
     env_file:
